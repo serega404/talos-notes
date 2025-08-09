@@ -1,0 +1,11 @@
+machine:
+  network:
+    hostname: worker1
+    interfaces:
+      - interface: eth0
+        dhcp: false
+        addresses:
+          - 192.168.111.63/24
+        routes:
+          - network: 0.0.0.0/0
+            gateway: 192.168.111.1
